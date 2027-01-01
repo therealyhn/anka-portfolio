@@ -356,7 +356,7 @@ function Contact() {
             {/* Row: copyright (desktop only) + action buttons */}
             <div className="pt-4 sm:pt-5 flex items-end justify-between w-full">
               <div className="hidden lg:flex text-[12px] sm:text-[13px] font-medium text-[#8E8D8D] items-center gap-x-2 sm:gap-x-2.5 pb-1 sm:pb-2">
-                <span>&copy;Anka Ljusic, 2026</span>
+                <span>&copy;Anka Ljusic, {new Date().getFullYear()}</span>
                 <span className="text-[#525252]">|</span>
                 <span>{portfolioLabel}</span>
                 <Link to="/privacy" className="text-[#525252] hover:text-white transition-colors duration-300 ml-1">
@@ -408,7 +408,7 @@ function Contact() {
                 {privacyLabel}
               </Link>
               <p className="text-[11px] font-medium text-[#8E8D8D]">
-                &copy;Anka Ljusic, 2026 &nbsp;|&nbsp; {portfolioLabel}
+                &copy;Anka Ljusic, {new Date().getFullYear()} &nbsp;|&nbsp; {portfolioLabel}
               </p>
               <div className="flex items-center gap-3 mt-0.5">
                 {footerData.socials.map((social) => {
